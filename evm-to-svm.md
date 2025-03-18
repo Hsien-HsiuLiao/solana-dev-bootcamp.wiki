@@ -1,0 +1,1 @@
+https://solana.com/ru/developers/evm-to-svm/complete-guide#developer-environment
