@@ -8,3 +8,5 @@ https://flagship.fyi/outposts/market-insights/top-7-depin-projects-on-solana/
 
 https://coingape.com/top-depin-projects-on-solana/
 
+https://spectrum-search.com/depin-and-the-rise-of-decentralized-infrastructure-jobs/
+
