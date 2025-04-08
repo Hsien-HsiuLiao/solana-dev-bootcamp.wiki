@@ -6,3 +6,5 @@ https://depinscan.io/chains/solana
 
 https://flagship.fyi/outposts/market-insights/top-7-depin-projects-on-solana/
 
+https://coingape.com/top-depin-projects-on-solana/
+
