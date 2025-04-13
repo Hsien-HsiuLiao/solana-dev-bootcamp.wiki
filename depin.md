@@ -14,4 +14,4 @@ https://www.peaq.network/blog/what-are-decentralized-physical-infrastructure-net
 
  A DePIN is a decentralized application that uses tokens to incentivize people to crowdsource and build connected real-world physical infrastructure.
 
-https://phantom.com/learn/crypto-101/depin-decentralized-physical-infrastructure-networks
+https://phantom.com/learn/crypto-101/depin-decentralized-physical-infrastructure-networks - The various types of DePIN networks are wireless networks (5G, WiFi, IoT), server networks (storage, VPN), sensor networks (weather, maps), and energy networks (power grids).
