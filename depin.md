@@ -10,3 +10,7 @@ https://coingape.com/top-depin-projects-on-solana/
 
 https://spectrum-search.com/depin-and-the-rise-of-decentralized-infrastructure-jobs/
 
+https://www.peaq.network/blog/what-are-decentralized-physical-infrastructure-networks-depin - February 24, 2023
+
+ A DePIN is a decentralized application that uses tokens to incentivize people to crowdsource and build connected real-world physical infrastructure.
+
