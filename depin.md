@@ -1,6 +1,6 @@
 https://solana.com/developers/guides/depin/getting-started
 
-https://www.helius.dev/blog/a-short-introduction-to-depin - August 12, 2024 depin spans six subsectors
+https://www.helius.dev/blog/a-short-introduction-to-depin - August 12, 2024 depin spans six subsectors, compute , AI , wireless , sensors , energy , and services .
 
 https://depinscan.io/chains/solana
 
