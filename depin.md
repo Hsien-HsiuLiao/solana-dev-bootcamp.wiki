@@ -5,7 +5,12 @@ https://www.helius.dev/blog/a-short-introduction-to-depin - August 12, 2024 depi
 Physical Resource Networks (PRNs)
 Digital Resource Networks (DRNs)
 
-https://depinscan.io/chains/solana
+https://depinscan.io/chains/solana - The most renowned Solana DePIN projects include Helium, Hivemapper and Render. Chains:
+Solana
+IoTeX
+Ethereum
+Polygon
+peaq
 
 https://flagship.fyi/outposts/market-insights/top-7-depin-projects-on-solana/
 
