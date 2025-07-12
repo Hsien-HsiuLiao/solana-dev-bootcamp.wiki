@@ -43,3 +43,6 @@ Although they did not win any prizes, we would also like to recognize, in no par
 [Green Energy Network (GEN)](https://arena.colosseum.org/projects/explore/green-energy-network-(gen)?ref=blog.colosseum.com)
 [SOLYD](https://arena.colosseum.org/projects/explore/solyd?ref=blog.colosseum.com)
 [GeoSVM](https://arena.colosseum.org/projects/explore/geosvm?ref=blog.colosseum.com)
+
+https://www.helius.dev/blog/solana-ecosystem-report-h1-2025#depin
+Case studies - Helium, Hivemapper, Shaga
