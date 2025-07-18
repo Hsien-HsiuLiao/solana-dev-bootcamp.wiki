@@ -46,3 +46,11 @@ Although they did not win any prizes, we would also like to recognize, in no par
 
 https://www.helius.dev/blog/solana-ecosystem-report-h1-2025#depin
 Case studies - Helium, Hivemapper, Shaga
+
+https://a16zcrypto.com/posts/article/6-use-cases-for-depin/ 
+1. Energy
+2. Telecom
+3. Transportation
+4. AI
+5. Robotics
+6. Healthcare
